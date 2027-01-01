@@ -1,3 +1,5 @@
 class Solution:
     def findCenter(self, edges: List[List[int]]) -> int:
-        return edges[0][0] if edges[0][0] in edges[1] else edges[0][1]
+        # The centre is in every edge, so it's the node shared by the first two
+        a, b = edges[0]
+        return a if a in edges[1] else b
